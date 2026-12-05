@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T10:35:45+01:00",
+  "status": "approved",
+  "items": [
+    {
+      "rank": 1,
+      "score": 10,
+      "keywords": [
+        "Incentium"
+      ],
+      "kind": "network",
+      "date": "2026-12-04",
+      "title": "ICT can now move to Base and trade on Aero",
+      "summary": "A bridge between the Incentium chain and Base is live in Beta, run by ict-swap.com on Hyperlane's standard contracts. ICT is locked on Incentium and created one to one on Base, with a limit of 25,000 ICT per day each way. On Base, ICT trades against USDC in an open pool on Aero. The route has not had an external audit yet, so start small.",
+      "source": "ict-swap.com",
+      "url": "https://ict-swap.com/guide/"
+    }
+  ]
+}
